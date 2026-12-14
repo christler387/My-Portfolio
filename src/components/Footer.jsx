@@ -12,7 +12,7 @@ export const Footer = () => {
         href="#hero"
         className="p-2 rounded-full bg-primary/20 hover:bg-primary text-primary trasition-colors"
       >
-        <ArrowUp01Icon size={20} />
+        <ArrowUp01Icon size={20 } />
       </a>
     </footer>
   );
